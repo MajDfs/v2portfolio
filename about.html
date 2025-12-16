@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos - Javier Terraza</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="about.html" class="active">À propos</a></li>
+            <li><a href="market.html">Marché de l'emploi</a></li>
+            <li><a href="documents.html">Pitch/CV/LM</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- About Page -->
+    <div class="page-content">
+        <h1 class="page-title">À PROPOS</h1>
+        
+        <div id="aboutCategories" class="about-categories">
+            <div class="category-card" onclick="showDetail('self-awareness')">
+                <div class="category-icon">🎯</div>
+                <h3>Self-awareness</h3>
+                <p>Ma juste valeur selon mes savoir-faire</p>
+            </div>
+            <div class="category-card" onclick="showDetail('interets')">
+                <div class="category-icon">💼</div>
+                <h3>Mes intérêts professionnels</h3>
+                <p>Mon projet et mes objectifs</p>
+            </div>
+            <div class="category-card" onclick="showDetail('attentes')">
+                <div class="category-icon">🏢</div>
+                <h3>Mes attentes</h3>
+                <p>Organisation & environnement de travail</p>
+            </div>
+            <div class="category-card" onclick="showDetail('competences')">
+                <div class="category-icon">⚡</div>
+                <h3>Mes compétences</h3>
+                <p>Mes forces, mes acquis et mon potentiel</p>
+            </div>
+        </div>
+
+        <!-- Self-awareness Detail -->
+        <div id="self-awareness" class="about-detail">
+            <h2>Self-awareness</h2>
+            <p>Actuellement étudiant en Bachelor à la HEG, spécialité Gestion des affaires internationales avec une orientation en Commodity Trading, je suis passionné par le monde de la finance et du trading depuis mon plus jeune âge.</p>
+            
+            <h3>Analyse de données et trading</h3>
+            <p>Ma passion pour l'analyse des marchés financiers est au cœur de mon projet professionnel. Analyser des données, lire des graphiques et déduire si c'est un bon setup ou non pour acheter ou vendre me passionne profondément. Pour moi, le trading est un art : chaque trader peut observer les mêmes graphiques mais en tirer des conclusions différentes, c'est cette dimension artistique et analytique qui me fascine.</p>
+            
+            <h3>Compétences linguistiques</h3>
+            <p>Maîtrisant quatre langues (français et espagnol en langues maternelles, anglais niveau B2-C1, et italien niveau B2), je dispose d'un atout majeur pour évoluer dans un environnement international. Cette polyvalence linguistique est essentielle dans le domaine du commodity trading où les échanges sont mondiaux.</p>
+            
+            <h3>Expérience professionnelle</h3>
+            <p>Mon expérience professionnelle chez Master Relocation depuis 2020 m'a permis de développer des compétences en gestion de la relation client, en organisation et en gestion du stress. J'ai également occupé plusieurs postes en stage dans différents départements (communication, ressources humaines, comptabilité, marketing), ce qui m'a donné une vision globale du fonctionnement d'une entreprise.</p>
+            
+            <h3>Ma personnalité INTJ</h3>
+            <p>En tant qu'INTJ, je suis un penseur stratégique et analytique. Je suis naturellement attiré par la complexité des systèmes et j'excelle dans l'identification de patterns et de tendances. Mon approche rationnelle et ma capacité à voir les connexions que d'autres pourraient manquer font de moi un candidat idéal pour le trading de commodités. Les INTJ sont connus pour leur vision à long terme et leur capacité à élaborer des stratégies sophistiquées, des qualités essentielles dans le monde du trading.</p>
+            
+            <button class="back-button" onclick="showCategories()">Retour</button>
+        </div>
+
+        <!-- Intérêts professionnels Detail -->
+        <div id="interets" class="about-detail">
+            <h2>Mes intérêts professionnels</h2>
+            
+            <h3>Les domaines d'intérêts</h3>
+            <p><strong>Le Trading de commodités :</strong> J'ai toujours été fasciné par le négoce international et la gestion des flux de marchandises. Le commodity trading combine à la fois l'analyse des marchés financiers, la compréhension des dynamiques géopolitiques et la maîtrise des chaînes d'approvisionnement mondiales. Genève, en tant que hub mondial du commodity trading, offre un environnement unique pour développer une expertise dans ce domaine.</p>
+            
+            <p><strong>L'analyse financière :</strong> La maîtrise de l'anglais et des outils d'analyse est essentielle dans le trading. J'ai développé mes compétences en analyse technique et fondamentale, ce qui me permet de mieux comprendre les nuances des communications financières internationales et d'améliorer mes capacités en analyse de données et en présentation des résultats.</p>
+            
+            <p><strong>L'informatique et les outils analytiques :</strong> L'informatique est un domaine qui me passionne pour son aspect technique et sa constante évolution. Que ce soit la programmation, la gestion de bases de données ou l'utilisation d'outils analytiques, cette discipline est indispensable dans le trading moderne, notamment pour l'analyse algorithmique et la modélisation financière.</p>
+            
+            <h3>La position d'intérêt : Trader Junior</h3>
+            <p>Mon projet professionnel se dirige vers la fonction de Trader Junior. Ce poste stratégique consiste à analyser les marchés financiers et à prendre des décisions d'investissement éclairées pour maximiser les profits. En tant que Trader, mon rôle sera d'analyser les tendances du marché, d'évaluer les risques et de mettre en œuvre des stratégies d'investissement en temps réel.</p>
+            
+            <p>Voici 3 brèves tâches qui suscitent mon intérêt :</p>
+            <ul>
+                <li><strong>Analyser les marchés financiers :</strong> En utilisant des outils analytiques avancés et des informations en temps réel pour anticiper les fluctuations des marchés et prendre des décisions d'achat ou de vente.</li>
+                <li><strong>Gérer le risque et la performance :</strong> Être responsable de l'évaluation et de la gestion des risques liés aux positions ouvertes, tout en cherchant à optimiser les rendements à long terme.</li>
+                <li><strong>Participer à des stratégies d'investissement diversifiées :</strong> Travailler en étroite collaboration avec d'autres traders et analystes pour élaborer des stratégies de trading efficaces et adaptées aux conditions du marché.</li>
+            </ul>
+            
+            <p>Cela me motive profondément car le rôle de Trader combine une grande analyse stratégique, une capacité à travailler sous pression et une prise de décision rapide, des éléments qui correspondent à mes compétences et à mes intérêts dans le secteur financier.</p>
+            
+            <h3>Lorsque j'occuperai la position de Trader Junior, je souhaite :</h3>
+            <ul>
+                <li><strong>Développer une expertise approfondie dans l'analyse des marchés financiers :</strong> Je veux améliorer constamment ma capacité à analyser les tendances du marché et à prédire les mouvements financiers.</li>
+                <li><strong>Optimiser la gestion des risques et maximiser la rentabilité :</strong> Mon objectif est de mettre en place des stratégies de gestion des risques qui permettent de limiter les pertes tout en maximisant les gains.</li>
+                <li><strong>Participer activement à la création et à l'adaptation de stratégies de trading innovantes :</strong> Je souhaite collaborer avec des collègues traders et analystes pour élaborer de nouvelles stratégies d'investissement qui s'adaptent aux évolutions du marché.</li>
+            </ul>
+            
+            <button class="back-button" onclick="showCategories()">Retour</button>
+        </div>
+
+        <!-- Attentes Detail -->
+        <div id="attentes" class="about-detail">
+            <h2>Mes attentes</h2>
+            
+            <h3>Envers l'organisation</h3>
+            <p>L'organisation que je souhaite rejoindre doit être tournée vers l'excellence et l'apprentissage continu, en favorisant un environnement où chaque individu peut se développer tout en contribuant au succès collectif.</p>
+            
+            <ul>
+                <li><strong>Excellence :</strong> L'organisation doit viser l'excellence dans toutes ses actions, encourageant l'amélioration continue et la remise en question constructive.</li>
+                <li><strong>Responsabilité collective :</strong> L'organisation doit encourager une responsabilisation partagée, où chaque collaborateur est pleinement impliqué dans la réussite collective.</li>
+                <li><strong>Agilité :</strong> L'agilité est une valeur clé pour réussir dans un monde en constante évolution. L'organisation doit savoir se réinventer et s'adapter rapidement.</li>
+                <li><strong>Respect de la diversité :</strong> La diversité des compétences et des perspectives doit être valorisée, créant ainsi un environnement inclusif et propice à l'innovation.</li>
+            </ul>
+            
+            <h3>Envers l'environnement</h3>
+            <p>Je souhaite évoluer dans un environnement stimulant et dynamique, où l'accent est mis sur l'innovation, la performance et la collaboration. Un environnement qui favorise la prise d'initiative, tout en offrant un cadre de travail structuré et soutenant.</p>
+            
+            <p>Je suis convaincu que la diversité des talents, des compétences et des parcours constitue un levier essentiel pour le succès collectif. L'équipe idéale se composerait d'individus passionnés, motivés et ouverts aux échanges, capables de travailler ensemble de manière fluide.</p>
+            
+            <h3>Ma personnalité INTJ</h3>
+            <p>Selon le MBTI, je suis <strong>INTJ</strong>, un penseur stratégique et analytique. Les INTJ sont des individus logiques et indépendants, qui aiment explorer des idées et des concepts abstraits. Ils sont motivés par la recherche de la vérité et la compréhension profonde des systèmes complexes.</p>
+            
+            <p>Les INTJ sont souvent considérés comme des innovateurs, capables de voir des connexions que d'autres pourraient manquer et d'apporter des solutions créatives aux problèmes.</p>
+            
+            <button class="back-button" onclick="showCategories()">Retour</button>
+        </div>
+
+        <!-- Compétences Detail -->
+        <div id="competences" class="about-detail">
+            <h2>Mes compétences</h2>
+            
+            <h3>Ma formation</h3>
+            <ul>
+                <li><strong>2016 - 2019 :</strong> CFC d'employé de commerce, École de commerce Nicolas Bouvier</li>
+                <li><strong>2020 - 2021 :</strong> Maturité professionnelle, École de commerce Nicolas Bouvier</li>
+                <li><strong>2022 - 2025 :</strong> Bachelor en Économie d'Entreprise, Haute École de Gestion de Genève</li>
+            </ul>
+            
+            <h3>Les compétences acquises pour mon projet professionnel</h3>
+            <p>La position de Trader Junior nécessite une combinaison de compétences techniques et interpersonnelles, que j'ai développées à travers mes formations académiques et mes expériences professionnelles.</p>
+            
+            <p><strong>Méthodes quantitatives :</strong> Ces compétences m'ont permis de maîtriser les outils statistiques nécessaires à l'analyse des marchés financiers et à la prise de décisions éclairées.</p>
+            
+            <p><strong>Strategic management :</strong> Cette formation m'a permis de comprendre les principes de gestion stratégique, un atout essentiel pour optimiser les performances financières.</p>
+            
+            <p><strong>Compétences techniques acquises :</strong></p>
+            <ul>
+                <li><strong>Analyser des données financières :</strong> Capacité à collecter et analyser des données financières pour en extraire des tendances pertinentes.</li>
+                <li><strong>Évaluer des risques :</strong> Compétence clé pour identifier et évaluer les risques associés aux décisions d'investissement.</li>
+                <li><strong>Communiquer des résultats financiers :</strong> Savoir synthétiser et présenter des analyses financières de manière claire.</li>
+            </ul>
+            
+            <h3>Soft-skills</h3>
+            <p>Avec l'arrivée du digital en entreprise, les compétences humaines sont devenues primordiales :</p>
+            
+            <ul>
+                <li><strong>Ponctualité :</strong> "Tu arrives toujours à l'heure, en tout cas c'est rare que tu ne le sois pas."</li>
+                <li><strong>Écoute active :</strong> "Lorsque je te parle d'une problématique, tu sais bien écouter tout en identifiant rapidement mes préoccupations."</li>
+                <li><strong>Esprit entrepreneurial :</strong> "Pas besoin de te dire deux fois la même chose, parfois même, tu l'auras expérimenté avant que je te le dise."</li>
+            </ul>
+            
+            <h3>Compétences linguistiques et informatiques</h3>
+            <p><strong>Langues :</strong> Français (langue maternelle), Espagnol (langue maternelle), Anglais (B2-C1), Italien (B2)</p>
+            
+            <p><strong>Informatique :</strong> Excellentes connaissances de la suite MS Office, maîtrise d'Internet, logiciels de gestion (Crésus), programmation</p>
+            
+            <button class="back-button" onclick="showCategories()">Retour</button>
+        </div>
+    </div>
+
+    <!-- Market Ticker -->
+    <div class="ticker">
+        <div class="ticker-content">
+            <span class="ticker-item ticker-up">BTC/USD ▲ 42,850.50</span>
+            <span class="ticker-item ticker-down">GOLD ▼ 2,045.30</span>
+            <span class="ticker-item ticker-up">OIL ▲ 78.65</span>
+            <span class="ticker-item ticker-up">S&P500 ▲ 4,785.50</span>
+            <span class="ticker-item ticker-down">EUR/USD ▼ 1.0850</span>
+            <span class="ticker-item ticker-up">NASDAQ ▲ 15,240.80</span>
+            <span class="ticker-item ticker-up">BTC/USD ▲ 42,850.50</span>
+            <span class="ticker-item ticker-down">GOLD ▼ 2,045.30</span>
+            <span class="ticker-item ticker-up">OIL ▲ 78.65</span>
+            <span class="ticker-item ticker-up">S&P500 ▲ 4,785.50</span>
+            <span class="ticker-item ticker-down">EUR/USD ▼ 1.0850</span>
+            <span class="ticker-item ticker-up">NASDAQ ▲ 15,240.80</span>
+        </div>
+    </div>
+
+    <script>
+        function showDetail(detailId) {
+            document.getElementById('aboutCategories').style.display = 'none';
+            document.querySelectorAll('.about-detail').forEach(detail => {
+                detail.classList.remove('active');
+            });
+            document.getElementById(detailId).classList.add('active');
+            window.scrollTo(0, 0);
+        }
+
+        function showCategories() {
+            document.getElementById('aboutCategories').style.display = 'grid';
+            document.querySelectorAll('.about-detail').forEach(detail => {
+                detail.classList.remove('active');
+            });
+            window.scrollTo(0, 0);
+        }
+    </script>
+</body>
+</html>

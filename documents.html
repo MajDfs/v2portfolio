@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documents - Javier Terraza</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="market.html">Marché de l'emploi</a></li>
+            <li><a href="documents.html" class="active">Pitch/CV/LM</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Documents Page -->
+    <div class="page-content">
+        <h1 class="page-title">PITCH / CV / LETTRE DE MOTIVATION</h1>
+        <div class="docs-container">
+            <div class="doc-card" onclick="openModal('pitch')">
+                <div class="doc-icon">🎤</div>
+                <h3>Elevator Pitch</h3>
+                <p>Mon pitch professionnel en 30 secondes</p>
+                <span class="doc-button">Voir</span>
+            </div>
+            <div class="doc-card" onclick="openModal('cv')">
+                <div class="doc-icon">📄</div>
+                <h3>Curriculum Vitae</h3>
+                <p>Mon parcours et mes expériences</p>
+                <span class="doc-button">Voir</span>
+            </div>
+            <div class="doc-card" onclick="openModal('lm')">
+                <div class="doc-icon">✉️</div>
+                <h3>Lettre de Motivation</h3>
+                <p>Ma motivation et mes aspirations</p>
+                <span class="doc-button">Voir</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Market Ticker -->
+    <div class="ticker">
+        <div class="ticker-content">
+            <span class="ticker-item ticker-up">BTC/USD ▲ 42,850.50</span>
+            <span class="ticker-item ticker-down">GOLD ▼ 2,045.30</span>
+            <span class="ticker-item ticker-up">OIL ▲ 78.65</span>
+            <span class="ticker-item ticker-up">S&P500 ▲ 4,785.50</span>
+            <span class="ticker-item ticker-down">EUR/USD ▼ 1.0850</span>
+            <span class="ticker-item ticker-up">NASDAQ ▲ 15,240.80</span>
+            <span class="ticker-item ticker-up">BTC/USD ▲ 42,850.50</span>
+            <span class="ticker-item ticker-down">GOLD ▼ 2,045.30</span>
+            <span class="ticker-item ticker-up">OIL ▲ 78.65</span>
+            <span class="ticker-item ticker-up">S&P500 ▲ 4,785.50</span>
+            <span class="ticker-item ticker-down">EUR/USD ▼ 1.0850</span>
+            <span class="ticker-item ticker-up">NASDAQ ▲ 15,240.80</span>
+        </div>
+    </div>
+
+    <!-- Modals -->
+    <!-- Pitch Modal -->
+    <div id="pitchModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('pitch')">&times;</span>
+            <h2>Elevator Pitch</h2>
+            <div class="modal-text">
+                <p>Bonjour, je m'appelle Javier Terraza. Je suis actuellement étudiant en dernière année de Bachelor en Économie d'Entreprise à la HEG de Genève, avec une spécialisation en Gestion des affaires internationales et une orientation en Commodity Trading.</p>
+                
+                <p>Passionné par les marchés financiers depuis mon enfance, j'ai développé une expertise en analyse technique et fondamentale des marchés de commodités. Ce qui me distingue, c'est ma capacité à transformer des données complexes en décisions stratégiques efficaces. Pour moi, le trading est un art où chaque graphique raconte une histoire différente selon qui l'observe.</p>
+                
+                <p>Fort de mon expérience professionnelle de 5 ans chez Master Relocation où j'ai géré la relation client et les situations sous pression, et de ma maîtrise de quatre langues (français, espagnol, anglais et italien), je dispose des compétences techniques et interpersonnelles nécessaires pour exceller dans le trading international.</p>
+                
+                <p>Mon profil INTJ me confère une approche stratégique et analytique qui me permet d'identifier des patterns que d'autres pourraient manquer. Je recherche une opportunité de Trader Junior où je pourrai mettre en pratique mes compétences analytiques et ma passion pour les marchés dans un environnement stimulant et challengeant.</p>
+                
+                <p>Je suis convaincu que ma détermination, mon goût du défi et ma capacité à prendre des décisions rapides sous pression feront de moi un atout précieux pour votre équipe de trading.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- CV Modal -->
+    <div id="cvModal" class="modal">
+        <div class="modal-content cv-modal">
+            <span class="close" onclick="closeModal('cv')">&times;</span>
+            <h2>Curriculum Vitae</h2>
+            <div class="cv-image-container">
+                <img src="cv-screenshot.png" alt="CV Javier Terraza" class="cv-image">
+            </div>
+        </div>
+    </div>
+
+    <!-- LM Modal -->
+    <div id="lmModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('lm')">&times;</span>
+            <h2>Lettre de Motivation</h2>
+            <div class="modal-text">
+                <p>Madame, Monsieur,</p>
+                
+                <p>Actuellement étudiant en dernière année de Bachelor en Économie d'Entreprise à la Haute École de Gestion de Genève, avec une spécialisation en Gestion des affaires internationales et une orientation en Commodity Trading, je me permets de vous adresser ma candidature pour un poste de Trader Junior au sein de votre établissement.</p>
+                
+                <p>Depuis mon plus jeune âge, le monde de la finance m'a toujours fasciné. Enfant, lorsqu'on me demandait quel métier je voulais exercer, je répondais invariablement "je veux être banquier". Cette passion ne s'est jamais démentie et s'est même affinée avec le temps. Aujourd'hui, c'est le domaine du trading, et plus particulièrement du commodity trading, qui représente mon objectif professionnel.</p>
+                
+                <p>Ce qui me motive particulièrement dans ce métier, c'est la dimension à la fois analytique et artistique du trading. Comme me l'a enseigné une de mes professeures, le trading est un art où chaque personne peut interpréter différemment les mêmes données. Cette capacité à analyser, à anticiper et à prendre des décisions stratégiques dans un environnement en constante évolution est ce qui m'anime au quotidien.</p>
+                
+                <p>Mon parcours académique à la HEG m'a permis de développer les compétences techniques nécessaires : analyse technique et fondamentale, méthodes quantitatives, strategic management, et compréhension approfondie des marchés des commodités. Ma formation m'a également donné une solide base en gestion des risques et en analyse de données financières, compétences essentielles pour réussir dans le trading.</p>
+                
+                <p>Au-delà des compétences techniques, mon expérience professionnelle de cinq ans chez Master Relocation m'a appris à gérer la pression, à prendre des décisions rapides et à maintenir d'excellentes relations avec les clients dans des situations parfois stressantes. Ces soft-skills sont, je pense, tout aussi importantes que les compétences techniques dans le métier de trader.</p>
+                
+                <p>Ma maîtrise de quatre langues (français et espagnol comme langues maternelles, anglais niveau B2-C1, et italien niveau B2) constitue un atout majeur pour évoluer dans le contexte international du commodity trading. Genève, en tant que hub mondial du négoce de matières premières, offre un environnement unique où ces compétences linguistiques trouvent toute leur valeur.</p>
+                
+                <p>Mon profil INTJ me confère une approche naturellement stratégique et analytique. Je suis capable d'identifier des patterns complexes et de développer des stratégies sophistiquées, qualités essentielles dans le trading. Mon goût pour le challenge, ma capacité à gérer le stress et ma détermination font de moi un candidat motivé et engagé.</p>
+                
+                <p>Je suis convaincu que votre entreprise représente l'environnement idéal pour développer mon expertise en commodity trading et contribuer activement à vos objectifs. Je serais honoré de pouvoir mettre mes compétences, ma passion et mon engagement au service de votre équipe.</p>
+                
+                <p>Je me tiens à votre disposition pour un entretien au cours duquel je pourrai vous exposer plus en détail mes motivations et mes compétences.</p>
+                
+                <p>Dans l'attente d'un retour favorable de votre part, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.</p>
+                
+                <p style="margin-top: 2rem;"><strong>Javier Terraza Paz</strong></p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openModal(type) {
+            document.getElementById(type + 'Modal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(type) {
+            document.getElementById(type + 'Modal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        }
+    </script>
+</body>
+</html>
